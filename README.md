@@ -1,8 +1,6 @@
 
 # Threat Hunting: Guest Account Abuse on an Azure Windows 11 VM
 
-**Paul Koumedzro** · SOC investigation portfolio project · Microsoft Defender for Endpoint and KQL
-
 Investigated an internet-exposed Windows 11 VM in a simulated enterprise environment called cyber range where the built-in Guest account was used to install malicious services. I reconstructed the attack, identified the likely entry point, and turned the findings into fleet-wide hunting queries.
 
 | Item | Detail |
