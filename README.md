@@ -197,3 +197,4 @@ IP reputation for these indicators was not validated as part of the original rep
 - A query hit is a lead, not proof. Scanner traffic and port-only matches need validation.
 - Stating what the data cannot show is part of the finding.
 
+https://drive.google.com/file/d/1eYujDRW-tjk9SRh79g7EP8XDIH5_-bO_/view?usp=sharing
