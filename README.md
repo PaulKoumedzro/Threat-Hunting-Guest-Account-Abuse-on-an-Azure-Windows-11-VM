@@ -191,7 +191,7 @@ IP reputation for these indicators was not validated in the original report.
 4. Collect logon and service events, remove leftover services, and rotate passwords. Rebuild if persistence is found.
 5. Alert on Guest activity, script-based service paths, public access to admin ports, and high-volume NTLM exchanges.
 
-<a hre="https://drive.google.com/file/d/1eYujDRW-tjk9SRh79g7EP8XDIH5_-bO_/view?usp=sharing">Read the Final Report</a>
+<a href="https://drive.google.com/file/d/1eYujDRW-tjk9SRh79g7EP8XDIH5_-bO_/view?usp=sharing">Read the Final Report</a>
 
 
 ## Lessons learned
