@@ -122,7 +122,10 @@ This returned 3,712 events, including successful Guest network logons on an emai
 
 I pivoted on `193.143.1.73`, which had a failed Guest logon on a lab host. Defender rated it Suspicious (62/100) and linked it to 27 active alerts in 14 cases. It is a separate lead, not a confirmed part of this incident.
 
-<img width="1407" height="845" alt="ip" src="https://github.com/user-attachments/assets/4ef6df74-2003-4cca-b7c5-b3f7d09e73c9" />
+<img width="1407" height="845" alt="ip" src="https://github.com/user-attachments/assets/4ef6df74-2003-4cca-b7c5-b3f7d09e73c9" /></br>
+
+OSINT on the IP reputation also confirmed that the IP `193.143.1.73` is malicious, involved in nefarious activity, and known for port scanning.
+<img width="1913" height="832" alt="image" src="https://github.com/user-attachments/assets/2304cbb5-a9f2-4f85-840a-d739fb241270" />
 
 
 ### NTLM guessing detection
@@ -178,15 +181,18 @@ This returned 30 rows. The visible rows match on port number only, not on a payl
 | URL path | `/3EBCE3A4.Png` |
 | Services | `AC00`, `AC01`, `AC06` |
 
-IP reputation for these indicators was not validated as part of the original report.
+IP reputation for these indicators was not validated in the original report.
 
 ## Response recommendations
 
 1. Remove internet access to the administrative ports and use Azure Bastion, just-in-time access or a VPN.
 2. Disable Guest and remove it from privileged groups.
 3. Block the attacker and payload addresses, and isolate the host if it cannot be confirmed clean.
-4. Collect logon and service events, remove leftover services and rotate passwords. Rebuild if persistence is found.
-5. Alert on Guest activity, script-based service paths, public access to admin ports and high-volume NTLM exchanges.
+4. Collect logon and service events, remove leftover services, and rotate passwords. Rebuild if persistence is found.
+5. Alert on Guest activity, script-based service paths, public access to admin ports, and high-volume NTLM exchanges.
+
+<a hre="https://drive.google.com/file/d/1eYujDRW-tjk9SRh79g7EP8XDIH5_-bO_/view?usp=sharing">Read the Final Report</a>
+
 
 ## Lessons learned
 
